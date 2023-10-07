@@ -69,11 +69,10 @@
 
 # 10. API Response Type 반드시 작성해주세요.
 
-- API Response Type은  API 호출하는 함수 바로 위에 작성해주세요.
+- API Response Type은 재상용이 없는 경우 API 호출하는 함수 바로 위에 작성해주세요.
+    - 만일 API Response Type 재사용 될 경우 밖으로 빼주세요. 
     - 이 함수는 컴포넌트 안이 아니라, 다른 코드에 작성되어 있어야 합니다.
     - API 분리 필수 !!!
 
 # 11. 반드시 모든 타입을 달 필요는 없습니다.
-
-- TS 컴파일러가 충분히 추론 가능할 경우 달지 않아도 됩니다.
 - [참고 문서](https://www.typescriptlang.org/docs/handbook/type-inference.html#handbook-content)
