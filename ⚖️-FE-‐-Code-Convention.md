@@ -37,7 +37,7 @@
 
 # 5. 상수 하드코딩 *지양*
 
-- 재사용 가능한 상수는 data 폴더에 둡니다.
+- 재사용 가능한 상수는 consts 폴더에 둡니다.
 - 상수 변수명은 대문자 스네이크 표기법(`NUM_QUESTIONS`)을 사용합니다.
 - 여기서 상수란 아래와 같은 것들이 있습니다.
     - 시스템 상수
@@ -56,6 +56,7 @@
 - 객체 타입은 `interface`, 나머지는 type 키워드 사용
 - [참고 문서](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#differences-between-type-aliases-and-interfaces)
 - 확실하게 개념 탑재하고 구별하기
+- 컴포넌트의 Prop 타입의 경우, `type ComponentProps = { ... }`의 형식으로 사용합니다. 
 
 # 8. Type은 가능한 좁히면 좋습니다.
 
@@ -69,10 +70,14 @@
 
 # 10. API Response Type 반드시 작성해주세요.
 
-- API Response Type은 재상용이 없는 경우 API 호출하는 함수 바로 위에 작성해주세요.
+- API Response Type은 재사용이 없는 경우 API 호출하는 함수 바로 위에 작성해주세요.
     - 만일 API Response Type 재사용 될 경우 밖으로 빼주세요. 
     - 이 함수는 컴포넌트 안이 아니라, 다른 코드에 작성되어 있어야 합니다.
     - API 분리 필수 !!!
 
 # 11. 반드시 모든 타입을 달 필요는 없습니다.
 - [참고 문서](https://www.typescriptlang.org/docs/handbook/type-inference.html#handbook-content)
+
+# 12. default export 지양
+- named export를 사용합니다. 
+- 1파일 1컴포넌트 원칙을 지킵니다. 
